@@ -1,3 +1,36 @@
+# TinyLink Frontend
+
+This is the frontend for TinyLink, built using React, Vite, and plain CSS.
+
+## Features
+
+- Dashboard to add, list, and delete short links
+- Stats page for each short link (click stats, last clicked time)
+- Copy short URL button (uses backend URL)
+- Form validation, error and loading states
+- Responsive and clean UI
+
+## Tech Stack
+
+- React
+- Vite (dev and build)
+- Plain CSS
+- Fetch API (no Axios/Tailwind/PostCSS)
+
+## Setup & Usage
+
+### 1. Clone repo and install dependencies
+
+
+### 2. Configure environment variables
+
+Copy `.env.example` to `.env`:
+
+For deployment, set these to your server/hosted API.
+
+### 3. Run the frontend app
+
+npm run dev
 
 By default, app runs at `http://localhost:5173`
 

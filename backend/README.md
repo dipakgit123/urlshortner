@@ -1,3 +1,40 @@
+# TinyLink Backend
+
+This is the backend API for the TinyLink URL shortener, built with Node.js, Express, Sequelize, and Postgres.
+
+## Features
+
+- REST API for creating, listing, getting stats, and deleting short links
+- Handles redirection and click statistics
+- Health check endpoint for monitoring
+- CORS enabled for local and deployed React apps
+- Deployed easily on Railway, Render, or similar platforms
+
+## Tech Stack
+
+- Node.js
+- Express
+- Sequelize ORM
+- Postgres (Neon recommended for free DB)
+
+## Setup & Usage
+
+### 1. Clone repo and install dependencies
+
+
+### 2. Set up environment variables
+
+Copy `.env.example` to `.env` and fill in your database info:
+
+
+### 3. Enable CORS (already included)
+
+CORS middleware is enabled in `app.js` so React frontend can connect.
+
+### 4. Start the server
+
+node server.js
+
 
 By default, backend runs on `http://localhost:5000`
 
