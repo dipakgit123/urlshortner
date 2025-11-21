@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Sequelize SQLite DB files (if used for local, ignore others if your setup differs)
+*.sqlite
+*.sqlite3
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/

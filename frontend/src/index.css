@@ -1,0 +1,112 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f8fafc;
+  color: #263238;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px #dfe3e6;
+}
+
+.header {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 32px;
+  color: #1565c0;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+}
+
+.btn {
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #c62828;
+  margin-left: 10px;
+  font-size: 1rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.table th,
+.table td {
+  border: 1px solid #e0e0e0;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.table th {
+  background-color: #eeeeee;
+  font-weight: bold;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  min-width: 60px;
+  border: none;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+.btn-delete {
+  background: #e57373;
+  color: #fff;
+}
+
+.btn-copy {
+  background: #64b5f6;
+  color: #fff;
+}
+
+.page-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-top: 16px;
+  color: #1976d2;
+}
+
+.card {
+  background: #f3f6f9;
+  padding: 16px;
+  border-radius: 6px;
+  margin-top: 12px;
+  box-shadow: 0 1px 6px #e3e3e3;
+}
